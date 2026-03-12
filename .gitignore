@@ -1,8 +1,6 @@
 # Python
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
 .venv/
 venv/
 .env
@@ -10,7 +8,7 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# OS
+# macOS
 .DS_Store
 
 # Data (keep local)
